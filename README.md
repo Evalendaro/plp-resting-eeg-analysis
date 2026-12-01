@@ -1,21 +1,27 @@
 # Resting-State Theta and Alpha Oscillations in Amputation and Phantom Limb Pain (HD-EEG)
 
-[![Paper DOI](https://img.shields.io/badge/Brain%20Topography-10.1007%2Fs10548--026--01210--w-blue)](https://doi.org/10.1007/s10548-026-01210-w)
+[![Brain Topography 2026](https://img.shields.io/badge/Brain%20Topography%20%282026%29-10.1007%2Fs10548--026--01210--w-blue)](https://doi.org/10.1007/s10548-026-01210-w)
 [![OSF Preregistration](https://img.shields.io/badge/OSF%20Preregistration-10.17605%2FOSF.IO%2FRW2MA-337ab7)](https://doi.org/10.17605/OSF.IO/RW2MA)
-[![Zenodo Code](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.17977342-informational)](https://doi.org/10.5281/zenodo.17977342)
+[![Zenodo Code](https://img.shields.io/badge/Zenodo%20Code-10.5281%2Fzenodo.17977342-informational)](https://doi.org/10.5281/zenodo.17977342)
 [![OpenNeuro Dataset](https://img.shields.io/badge/OpenNeuro-ds006921-brightgreen)](https://doi.org/10.18112/openneuro.ds006921.v1.1.1)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
+[![Prior Work: IEEE EMBC 2021](https://img.shields.io/badge/Prior%20Work%20%7C%20IEEE%20EMBC%20%282021%29-10.1109%2FEMBC46164.2021.9630561-purple)](https://doi.org/10.1109/EMBC46164.2021.9630561)
+[![Prior Work: OHBM 2019](https://img.shields.io/badge/Prior%20Work%20%7C%20OHBM%20%282019%29-Abstract%20PDF-purple)](https://research.chalmers.se/publication/513871/file/513871_AdditionalFile_8bee792d.pdf)
+[![Prior Work: ICPLP 2020](https://img.shields.io/badge/Prior%20Work%20%7C%20ICPLP%20%282020%29-Details-purple)](#related-prior-work-on-this-eeg-cohort)
+
 ## Project Hub
 
-This repository gathers the open-science artifacts for our pre-registered high-density resting-state EEG investigation of phantom limb pain (PLP), led by **Malin Ramne** (Chalmers University of Technology) and **Eva Lendaro** (MIT):
+This repository gathers the open-science artifacts for our resting-state high-density EEG research program on phantom limb pain (PLP), centered on the pre-registered 2026 study by **Malin Ramne** (Chalmers University of Technology) and **Eva Lendaro** (MIT) together with earlier foundational work on overlapping EEG cohorts:
 
 | Resource | Description | Link / DOI |
 | :--- | :--- | :--- |
-| **Published Article** | *Brain Topography* (2026), 39(4):58 — Open Access (CC-BY 4.0) | [10.1007/s10548-026-01210-w](https://doi.org/10.1007/s10548-026-01210-w) · [PMID 42171820](https://pubmed.ncbi.nlm.nih.gov/42171820/) · [PMC13197317](https://pmc.ncbi.nlm.nih.gov/articles/PMC13197317/) |
+| **Published Article (2026)** | *Brain Topography*, 39(4):58 — Open Access (CC-BY 4.0) | [10.1007/s10548-026-01210-w](https://doi.org/10.1007/s10548-026-01210-w) · [PMID 42171820](https://pubmed.ncbi.nlm.nih.gov/42171820/) · [PMC13197317](https://pmc.ncbi.nlm.nih.gov/articles/PMC13197317/) |
 | **Preregistration** | OSF Secondary Data Preregistration & Statistical Analysis Plan | [osf.io/rw2ma](https://osf.io/rw2ma/) · [10.17605/OSF.IO/RW2MA](https://doi.org/10.17605/OSF.IO/RW2MA) |
 | **Analytic Code** | MATLAB preprocessing & statistical analysis pipeline (mirrored here) | [10.5281/zenodo.17977342](https://doi.org/10.5281/zenodo.17977342) (v1: [zenodo.17977343](https://doi.org/10.5281/zenodo.17977343)) |
 | **Open BIDS Dataset** | High-Density Resting-State EEG of PLP & Controls (`N = 38`, CC0) | [OpenNeuro ds006921](https://doi.org/10.18112/openneuro.ds006921.v1.1.1) · [GitHub Mirror](https://github.com/OpenNeuroDatasets/ds006921) · [NEMAR](https://nemar.org/dataset/on006921) |
+| **Prior Paper (EMBC 2021)** | Common Spatial Pattern (CSP) + ML detection of PLP from resting EEG (`N = 26`, 93.7% LOOCV) | [10.1109/EMBC46164.2021.9630561](https://doi.org/10.1109/EMBC46164.2021.9630561) · [PMID 34891394](https://pubmed.ncbi.nlm.nih.gov/34891394/) · [Full-Text PDF](https://research.chalmers.se/publication/533207/file/533207_Fulltext.pdf) |
+| **Prior Posters / Talks (2019–2020)** | Preliminary alpha-oscillation EEG analyses on early cohort subsets (OHBM 2019 & ICPLP 2020) | [OHBM 2019 Abstract PDF](https://research.chalmers.se/publication/513871/file/513871_AdditionalFile_8bee792d.pdf) · [Chalmers Record](https://research.chalmers.se/en/publication/513871) · [Details ↓](#related-prior-work-on-this-eeg-cohort) |
 
 > **Archival Mirror Note:** All files in `code/` are extracted verbatim (MD5-verified) from the Zenodo archive [10.5281/zenodo.17977343](https://doi.org/10.5281/zenodo.17977343) (`code.zip`) under the original **CC-BY 4.0** license, crediting Malin Ramne & Eva Lendaro.
 
@@ -114,9 +120,11 @@ Generated figures and statistical outputs are saved under `Data/Preprocessed/ana
 
 As documented in the [OSF preregistration](https://osf.io/rw2ma/), earlier subsets of this EEG dataset were analyzed in prior work investigating EEG biomarkers of phantom limb pain:
 
-* **IEEE EMBC 2021:** Lendaro, E., Balouji, E., Baca, K., Azam Sheikh, M., & Ortiz-Catalan, M. (2021). Common Spatial Pattern EEG decomposition for Phantom Limb Pain detection. *43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)*, 726–729. DOI: [10.1109/EMBC46164.2021.9630561](https://doi.org/10.1109/EMBC46164.2021.9630561)
+* **IEEE EMBC 2021:** Lendaro, E., Balouji, E., Baca, K., Azam Sheikh, M., & Ortiz-Catalan, M. (2021). Common Spatial Pattern EEG decomposition for Phantom Limb Pain detection. *43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)*, 726–729.
+  * **DOI:** [10.1109/EMBC46164.2021.9630561](https://doi.org/10.1109/EMBC46164.2021.9630561) · **PubMed:** [PMID 34891394](https://pubmed.ncbi.nlm.nih.gov/34891394/) · **Open Full Text:** [Chalmers PDF](https://research.chalmers.se/publication/533207/file/533207_Fulltext.pdf) ([Record](https://research.chalmers.se/en/publication/533207))
 * **ICPLP 2020:** Lendaro, E., & Ortiz-Catalan, M. (2020). *Towards EEG Signatures of Phantom Limb Pain*. Conference presentation at the International Conference on Phantom Limb Pain (ICPLP).
 * **OHBM 2019:** Lendaro, E., & Ortiz-Catalan, M. (2019). *Alpha Oscillation in Phantom Limb Pain Patients: A Neuropathic Pain Signature*. Conference poster at the Organization for Human Brain Mapping (OHBM).
+  * **Abstract:** [Chalmers PDF](https://research.chalmers.se/publication/513871/file/513871_AdditionalFile_8bee792d.pdf) ([Record](https://research.chalmers.se/en/publication/513871))
 
 ---
 
