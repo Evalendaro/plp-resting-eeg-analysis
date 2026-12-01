@@ -1,0 +1,21 @@
+# MATLAB temporary and autosave files
+*.asv
+*.m~
+*.mlx~
+*.slx.autosave
+*.mdl.autosave
+
+# Local raw and preprocessed EEG datasets (download from OpenNeuro ds006921)
+Data/
+
+# Third-party MATLAB toolboxes placed into code/Supporting functions/
+code/Supporting functions/discover-eeg-master/
+code/Supporting functions/eeglab*/
+code/Supporting functions/Fieldtrip*/
+code/Supporting functions/FieldTrip*/
+code/Supporting functions/BCT/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini

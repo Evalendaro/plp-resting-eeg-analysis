@@ -1,0 +1,52 @@
+{
+	"NCores": 1,
+    
+    "EEGLabPath": "./Supporting functions/eeglab2025.0.0",
+	"FieldtripPath": "./Supporting functions/FieldTrip toolbox",
+	"BrainConnectivityToolboxPath" : "./Supporting functions/BCT/2019_03_03_BCT",
+
+	"StudyName": "Investigating Neuro-Ocillatory Correlates of Phantom Limb Pain with Resting State High-Density EEG",
+	"RawDataPath": "../Data/ds006921",
+	"PreprocessedDataPath": "../Data/Preprocessed",
+	"Session" : [],
+	"Run" : [],
+	"Task" : [],
+	"BidsChanloc" : "off",
+	"NoseDir": [],
+	"RefCoord" : {
+		"X": [],
+		"Y": [],
+		"Z": []},
+
+	"DownsamplingRate" : 250,
+	"FlatLineCriterion" : 5,
+	"ChannelCriterion" : 0.8,
+	"LineNoiseCriterion" : 4,
+	"HighPass" : [0.25, 0.75],
+	"AddRefChannel" : "off",
+    "NICARepetitions": 5,
+	"ICLabel" : [[null, null], [0.8, 1], [0.8, 1], [null, null],[null, null],[null, null],[null, null]],
+	"BurstCriterion" : 20,
+	"WindowCriterion" : 0.25,
+	"WindowCriterionTolerances" : "[-Inf,7]",
+    "RejectBadTimeSegments" : "on",
+	"EpochLength" : 5,
+	"EpochOverlap" : 0.5,
+
+	"BrainFeatExtr":true,
+	"FreqRes" : 0.1,
+	"Pad": [],
+	"FreqBand" : {
+		"theta": [],		
+		"alpha": [],
+		"beta": [],
+		"gamma": []},
+	"Taper" : "dpss",
+	"Tapsmofrq" : 1,
+	"HeadModelPath" : "standard_bem.mat",
+	"SurfaceModelPath" : "surface_white_both.mat",
+	"AtlasPath" : "parcellations/Schaefer2018_100Parcels_7Networks_order_FSLMNI152_1mm.Centroid_RAS.csv",
+	"FreqResConnectivity" : 0.5,
+	"ConnMatrixThreshold" : 0.2
+}
+

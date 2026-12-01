@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+title: "Analytic Code for: Resting-State Theta and Alpha Oscillations in Amputation and Phantom Limb Pain"
+message: "If you use this code or dataset in your research, please cite the Brain Topography (2026) article, the Zenodo code archive, and the OpenNeuro BIDS dataset."
+type: software
+authors:
+  - given-names: Malin
+    family-names: Ramne
+    affiliation: "Chalmers University of Technology"
+    orcid: "https://orcid.org/0000-0001-8021-5420"
+  - given-names: Eva
+    family-names: Lendaro
+    affiliation: "Massachusetts Institute of Technology"
+    orcid: "https://orcid.org/0000-0001-9545-7633"
+repository-code: "https://github.com/Evalendaro/plp-resting-eeg-analysis"
+url: "https://osf.io/rw2ma/"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.17977342"
+    description: "Zenodo concept DOI for the analytic code archive"
+  - type: doi
+    value: "10.5281/zenodo.17977343"
+    description: "Zenodo version DOI mirrored in this repository"
+  - type: doi
+    value: "10.17605/OSF.IO/RW2MA"
+    description: "OSF Secondary Data Preregistration"
+  - type: doi
+    value: "10.18112/openneuro.ds006921.v1.1.1"
+    description: "OpenNeuro BIDS resting-state EEG dataset (ds006921)"
+license: CC-BY-4.0
+date-released: "2025-01-12"
+keywords:
+  - phantom limb pain
+  - resting-state EEG
+  - high-density EEG
+  - theta power
+  - peak alpha frequency
+  - BIDS
+  - preregistration
+  - MATLAB
+preferred-citation:
+  type: article
+  title: "Resting-State Theta and Alpha Oscillations in Amputation and Phantom Limb Pain: A Pre-Registered High-Density EEG Study"
+  authors:
+    - given-names: Malin
+      family-names: Ramne
+      affiliation: "Department of Electrical Engineering, Chalmers University of Technology, Gothenburg, Sweden"
+      orcid: "https://orcid.org/0000-0001-8021-5420"
+    - given-names: Eva
+      family-names: Lendaro
+      affiliation: "Department of Brain and Cognitive Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA"
+      orcid: "https://orcid.org/0000-0001-9545-7633"
+  journal: "Brain Topography"
+  volume: 39
+  issue: 4
+  start: 58
+  year: 2026
+  month: 5
+  doi: "10.1007/s10548-026-01210-w"
