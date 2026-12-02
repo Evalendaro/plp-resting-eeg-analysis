@@ -12,7 +12,7 @@
 
 ## Project Hub
 
-This repository gathers the open-science artifacts for our resting-state high-density EEG research program on phantom limb pain (PLP), centered on the pre-registered 2026 study by **Malin Ramne** (Chalmers University of Technology) and **Eva Lendaro** (MIT) together with earlier foundational work on overlapping EEG cohorts:
+This repository gathers the open-science artifacts for our resting-state high-density EEG research program on phantom limb pain (PLP), centered on the pre-registered 2026 study by **Malin Ramne** (Chalmers University of Technology) and **[Eva Lendaro](https://evalendaro.github.io/)** (MIT) together with earlier foundational work on overlapping EEG cohorts:
 
 | Resource | Description | Link / DOI |
 | :--- | :--- | :--- |
